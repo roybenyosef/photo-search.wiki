@@ -36,7 +36,8 @@ Here's a high-level overview of the steps involved in your project:
 5. Test your trained model on the testing set and analyze its performance.
 6. Deploy your model in a Python application that allows you to search for family members in your local storage photos.
 
-Good luck with your project!
+
+----------------------------------
 
 Q: How can I the extend this to also allow for searching things like 'picnic', 'trip in Italy' and so on.
 
@@ -62,6 +63,8 @@ To extend your project to search for specific events or locations, you can incor
 
 By following these steps, you can extend your project to search for specific events or locations in your family photos. This will enable you to quickly find photos from a picnic or a trip to Italy, for example, based on the content and metadata of the images.
 
+----------------------------------
+
 Q: What can I use for text based search?
 
 A: 
@@ -77,6 +80,8 @@ For text-based search, you can use an information retrieval library or a search 
 4. SQLite FTS (Full-Text Search): If you prefer a lightweight, serverless solution, you can use SQLite's FTS extension. SQLite is a C library that provides a serverless, self-contained SQL database engine, and its FTS extension enables you to perform full-text search on text data. The Python standard library includes the `sqlite3` module, which allows you to interact with SQLite databases. Documentation: https://www.sqlite.org/fts3.html
 
 Choose one of these libraries or platforms based on your needs, such as the size of your dataset, desired search performance, and the complexity of search queries. Remember to store relevant text data (e.g., location names, scene labels, object labels) associated with your photos in the search index, so you can perform text-based queries effectively.
+
+----------------------------------
 
 Q: What would you recommend for the user interface?
 
